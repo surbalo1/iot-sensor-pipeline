@@ -154,6 +154,9 @@ iot-sensor-pipeline/
 │       ├── index.html
 │       └── app.js             # Chart.js visualization
 │
+├── 🗄️ db/
+│   └── init.sql              # Creates the readings table on first start
+│
 └── 📡 mosquitto/              # MQTT broker config
     └── config/
         └── mosquitto.conf

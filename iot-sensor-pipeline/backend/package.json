@@ -1,19 +1,20 @@
 {
-  "name": "backend",
+  "name": "iot-sensor-backend",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "MQTT to PostgreSQL backend with a live dashboard",
+  "main": "app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node app.js"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "MIT",
   "dependencies": {
     "dotenv": "^17.2.3",
     "express": "^5.1.0",
     "mqtt": "^5.14.1",
     "pg": "^8.16.3",
     "socket.io": "^4.8.1"
-  }
+  },
+  "private": true
 }
